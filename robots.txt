@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin.html
 Disallow: /api/
 
-Sitemap: https://boutique-gold-two.vercel.app/sitemap.xml
+Sitemap: https://boutiquemovel.vercel.app/sitemap.xml
